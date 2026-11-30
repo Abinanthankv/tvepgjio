@@ -1,0 +1,27 @@
+{
+  "generated_at": 1796026660,
+  "manifest": "https://cncverse.dpdns.org/u/p_j98yszu454o7/manifest.json",
+  "quality_policy": "highest",
+  "stream_format": "auto",
+  "min_ttl_seconds": 900,
+  "records": 6873,
+  "dash_ready": 4,
+  "dash_errors": 74,
+  "errors": 0,
+  "quality_counts": {
+    "0": 5993,
+    "1080": 871,
+    "576": 8,
+    "2160": 1
+  },
+  "playlists": {
+    "cncverse.m3u": 6873,
+    "cncverse_hls.m3u": 6873,
+    "cncverse_playlists/cncverse_clown-iptv.m3u": 5796,
+    "cncverse_playlists/cncverse_jio-tv.m3u": 1003,
+    "cncverse_playlists/cncverse_jiohotstar-2.m3u": 74,
+    "cncverse_playlists_hls/cncverse_clown-iptv.m3u": 5796,
+    "cncverse_playlists_hls/cncverse_jio-tv.m3u": 1003,
+    "cncverse_playlists_hls/cncverse_jiohotstar-2.m3u": 74
+  }
+}
